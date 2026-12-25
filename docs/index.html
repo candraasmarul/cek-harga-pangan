@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Wajar nggak harganya?</title>
+<meta name="description" content="Bandingkan harga pangan yang kamu lihat di pasar dengan harga biasa di 111 kota dan kabupaten.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gantari:wght@400..800&family=Permanent+Marker&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14181c);--ink:light-dark(#0d2240,#e9eef4);--redup:light-dark(#4d5d73,#a3b0be);--garis:light-dark(#d5dbe2,#343d47);
+--biru:#1560bd;--oranye:#f2661f;--turun:light-dark(#1560bd,#5b9df0);--naik:light-dark(#e2570f,#f47a3a);--tetap:light-dark(#bcc6d0,#5b6977);--kardus:#cfa873;--perak:light-dark(#e3e8ec,#232b33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Gantari,"Segoe UI",sans-serif;overflow-x:clip}
+.isi{max-width:1160px;margin:auto;padding:0 clamp(16px,4vw,40px)}
+h1,h2,h3,p,ul,fieldset{margin:0;padding:0;border:0}
+h1{font-size:clamp(38px,6.2vw,64px);line-height:1;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;font-weight:750;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:18px;line-height:1.3;font-weight:700}
+.kecil{font-size:14px;line-height:1.5;color:var(--redup);max-width:68ch}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:6px}
+
+/* Terpal: biru = murah, polos = wajar, oranye = mahal */
+.terpal{--t:var(--perak);--teks:var(--ink);background-color:var(--t);color:var(--teks);transition:background-color .45s,color .3s;padding:clamp(28px,4vw,52px) 0 64px;position:relative;
+background-image:repeating-linear-gradient(0deg,#ffffff0f 0 1px,transparent 1px 4px),repeating-linear-gradient(90deg,#00000009 0 1px,transparent 1px 4px)}
+.murah{--t:var(--biru);--teks:#fff}.mahal{--t:var(--oranye);--teks:#0d2240}
+.terpal::after{content:"";position:absolute;inset:auto 0 0;height:38px;border-top:2px dashed color-mix(in srgb,var(--teks) 34%,transparent);
+background:radial-gradient(circle at 50% 50%,var(--bg) 0 5px,#8d99a5 5.5px 6.5px,#dfe5ea 7px 9px,#8d99a5 9.5px 10px,transparent 10.5px) center/132px 100%}
+.dua{display:grid;gap:28px clamp(28px,5vw,72px);align-items:center}
+.atur{display:grid;gap:20px}
+.atur>p{font-size:18px;line-height:1.45;max-width:40ch}.atur .pilih,.atur select{max-width:450px}
+legend,.judul{font-weight:650;font-size:15px;padding:0;margin-bottom:8px;display:block}
+.pilih{display:flex;flex-wrap:wrap;gap:8px}
+.pilih label{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 15px;border:1.5px solid currentColor;border-radius:9px;font-weight:600;cursor:pointer}
+.pilih input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.pilih label:has(:checked){background:var(--teks);color:var(--t);border-color:var(--teks)}
+.pilih label:has(:focus-visible){outline:3px solid var(--teks);outline-offset:3px}
+select{font:600 17px Gantari,"Segoe UI",sans-serif;color:#0d2240;background:#fff;border:1.5px solid #0d2240;border-radius:9px;height:50px;padding:0 12px;width:100%}
+
+/* Timbangan dan papan harga kardus */
+.timbangan{position:relative;width:min(100%,400px);margin:auto;container-type:inline-size}
+.timbangan svg{display:block;width:100%;height:auto;overflow:visible}
+.papan{position:absolute;z-index:1;left:50%;top:0;translate:-50% 0;rotate:-2.5deg;display:flex;align-items:baseline;justify-content:center;gap:4px;width:76cqw;padding:2.2cqw 3cqw 1.8cqw;color:#1d1408;background:var(--kardus);
+background-image:repeating-linear-gradient(90deg,#00000012 0 1px,transparent 1px 5px);clip-path:polygon(0 3%,22% 0,51% 3%,78% 1%,100% 4%,99% 52%,100% 97%,70% 100%,38% 97%,1% 100%,2% 45%);font:6.3cqw/1.2 "Permanent Marker",cursive;cursor:text}
+.papan input{font:inherit;font-size:8.8cqw;color:inherit;background:none;border:0;border-bottom:2px dotted #1d140899;padding:0;width:44cqw;text-align:center}
+.papan input:focus{outline:0;border-bottom:3px solid #1d1408}
+.papan:focus-within{background-color:#e2bf8c}
+.jarum{transform-origin:200px 322px;transition:transform .75s cubic-bezier(.3,1.5,.5,1)}
+.hasil{text-align:center;font-size:18px;line-height:1.45;max-width:38ch;margin:14px auto 0;text-wrap:pretty}
+.hasil b{font-weight:750}
+.terpal .kecil{color:inherit;text-align:center;max-width:44ch;margin:8px auto 0}
+
+.bagian{padding-block:clamp(40px,6vw,72px)}
+.kelanjutan{display:grid;gap:44px clamp(32px,5vw,72px)}
+.kotak{display:grid;grid-template:repeat(5,1fr)/repeat(20,1fr);grid-auto-flow:column;gap:3px;margin:18px 0 12px}
+.kotak i{aspect-ratio:1;border-radius:2px;background:var(--w)}
+.kunci{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin-bottom:14px}
+.kunci li{display:flex;align-items:center;gap:8px}
+.kunci i{width:13px;height:13px;border-radius:2px;background:var(--w);flex:none}
+.kunci b{font-size:22px;font-weight:750;font-variant-numeric:tabular-nums}
+#grafik{display:block;width:100%;height:250px;margin:12px 0 6px;touch-action:pan-y;overflow:visible}
+#grafik text{font-size:13px;fill:var(--redup)}
+details{margin-top:12px}summary{cursor:pointer;font-weight:650;min-height:44px;display:flex;align-items:center;gap:8px;list-style:none}
+summary::before{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;rotate:-45deg;transition:rotate .15s}[open]>summary::before{rotate:45deg}
+summary::-webkit-details-marker{display:none}
+.gulir{overflow-x:auto}table{border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums;width:100%}
+th,td{padding:7px 10px 7px 0;border-bottom:1px solid var(--garis);text-align:right;vertical-align:bottom}th:first-child,td:first-child{text-align:left}th{font-weight:650;font-size:14px;line-height:1.3}
+
+.tandai{--teks:#0d2240;--t:var(--oranye);background:var(--oranye);color:var(--teks)}
+.tandai p{max-width:66ch;margin-top:12px}
+.tandai fieldset{margin-top:22px}
+.kota{columns:4 144px;column-gap:24px;list-style:none;margin:20px 0 0}
+.kota li{padding:5px 0;break-inside:avoid;line-height:1.35}
+.kota .ini{font-weight:800;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+.tandai th,.tandai td{border-color:#0d224055}#nilai{margin-top:30px}#nilai h3{margin-bottom:8px}
+
+.dua-rapor{display:grid;gap:36px clamp(32px,5vw,72px);margin:26px 0 8px}
+.batang{display:grid;grid-template-columns:116px minmax(0,1fr);gap:14px 12px;align-items:center;margin-top:14px}
+.batang div{display:grid;gap:2px}
+.batang span{display:flex;align-items:center;gap:8px;font-size:14px;font-variant-numeric:tabular-nums;line-height:1.2}
+.batang span::before{content:"";height:15px;width:calc(var(--n)*1.6%);background:var(--w);border-radius:0 4px 4px 0}
+.batang .utama{font-weight:750;font-size:16px}
+.batas{display:grid;gap:22px clamp(32px,5vw,72px);margin-top:24px}
+.batas p{margin-top:4px;max-width:58ch}
+footer{background:var(--biru);color:#fff;padding:36px 0 44px}footer p{max-width:78ch}footer p+p{margin-top:10px}
+
+@media(min-width:680px){.dua{grid-template-columns:minmax(0,1fr) minmax(0,min(44%,400px))}.kelanjutan,.dua-rapor,.batas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:400px){.batang{grid-template-columns:104px minmax(0,1fr)}.batang strong{font-size:15px}.pilih label{padding:0 12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="terpal" id="terpal">
+ <div class="isi dua">
+  <form class="atur" id="atur">
+   <h1>Wajar nggak harganya?</h1>
+   <p>Ketik harga yang kamu lihat di pasar, lalu bandingkan dengan harga biasa di kota yang sama.</p>
+   <fieldset><legend>Bahan</legend><div class="pilih">
+    <label><input type="radio" id="b1" name="bahan" value="bawang merah" checked>Bawang merah</label>
+    <label><input type="radio" id="b2" name="bahan" value="bawang putih">Bawang putih</label>
+    <label><input type="radio" id="b3" name="bahan" value="telur ayam">Telur</label>
+    <label><input type="radio" id="b4" name="bahan" value="daging ayam">Ayam</label>
+    <label><input type="radio" id="b5" name="bahan" value="beras medium">Beras</label>
+    <label><input type="radio" id="b6" name="bahan" value="gula pasir">Gula</label>
+    <label><input type="radio" id="b7" name="bahan" value="daging sapi">Sapi</label>
+   </div></fieldset>
+   <div><label class="judul" for="kota">Kota atau kabupaten</label><select id="kota"></select></div>
+  </form>
+  <div>
+   <div class="timbangan">
+    <label class="papan"><span>Rp</span><input id="harga" form="atur" inputmode="numeric" autocomplete="off" maxlength="9" aria-label="Harga per kilogram dalam rupiah"><span>/kg</span></label>
+    <svg viewBox="0 0 400 480" aria-hidden="true">
+     <defs>
+      <g id="g-merah"><path fill="none" stroke="#d9c4a6" stroke-width="1.8" stroke-linecap="round" d="M-5 25L-9 33M0 26V35M5 25L9 32"/><path fill="#b43c69" d="M-4-30C-6-20-29-16-29 5-29 20-14 27 0 27S29 20 29 5C29-16 8-20 5-30Z"/><path fill="#93284f" d="M5-30C8-20 29-16 29 5 29 20 14 27 0 27 22 18 18-10-1-22L0-30Z"/><path fill="none" stroke="#7d1f44" stroke-width="1.6" d="M-3-24C-17-10-18 12-9 25M-1-24C-3-6-2 12 0 26M3-24C15-10 17 10 11 25"/><path fill="#c99466" d="M-7-23C-3-30-4-38-9-46-3-45 0-42 2-38 4-41 6-43 10-44 5-37 4-30 8-23 3-20-3-20-7-23Z"/><path fill="none" stroke="#e58fb0" stroke-width="4.5" stroke-linecap="round" d="M-21-2C-23 4-22 10-18 15"/></g>
+      <g id="g-putih"><path fill="#f7f2e8" d="M0-34C3-20 30-14 30 9 30 25 15 31 0 31S-30 25-30 9C-30-14-3-20 0-34Z"/><path fill="none" stroke="#cfc1ae" stroke-width="2" d="M-1-20C-15-8-17 16-10 30M1-20C15-8 17 16 10 30"/><path fill="none" stroke="#c7a3b8" stroke-width="2.5" stroke-linecap="round" d="M-23 2C-25 11-22 19-18 24M23 2C25 11 22 19 18 24"/><path fill="#e2d6c3" d="M-5-26L-4-48 5-46 5-26Z"/></g>
+      <g id="g-telur"><path fill="#d79c69" d="M0-31C15-31 24-9 24 6 24 21 14 30 0 30S-24 21-24 6C-24-9-15-31 0-31Z"/><path fill="#bd7f4d" d="M22-6C28 16 14 30 0 30-9 30-17 26-21 18-4 26 18 20 22-6Z"/><ellipse cx="-8" cy="-9" rx="5" ry="10" fill="#efc79f" transform="rotate(18 -8 -9)"/></g>
+      <g id="g-ayam"><path stroke="#f6eddf" stroke-width="10" stroke-linecap="round" d="M34 0H66"/><circle cx="69" cy="-6" r="7" fill="#f6eddf"/><circle cx="69" cy="6" r="7" fill="#f6eddf"/><path fill="#f1b095" d="M-46 2C-46-22-24-32-2-28 20-24 28-9 42-6V6C28 9 20 26-4 29-28 32-46 24-46 2Z"/><path fill="#dd8f74" d="M42 6C28 9 20 26-4 29-24 31-40 26-45 11-26 22 14 20 42 1Z"/><path fill="none" stroke="#fbd6c5" stroke-width="5" stroke-linecap="round" d="M-32-8C-25-17-14-19-4-17"/></g>
+      <pattern id="g-butir" width="26" height="20" patternUnits="userSpaceOnUse"><path stroke="#cfc3a4" stroke-width="2.6" stroke-linecap="round" d="M4 5L9 3M16 8L20 11M8 15L12 14M22 17L25 14"/></pattern>
+      <pattern id="g-kristal" width="16" height="16" patternUnits="userSpaceOnUse"><path fill="#d9cfb6" d="M2 3h3v3h-3zM10 9h3v3h-3zM12 1h2v2h-2zM4 11h2v2h-2z"/></pattern>
+     </defs>
+     <path stroke="#b98b52" stroke-width="7" stroke-linecap="round" d="M196 48L202 130"/>
+     <g id="barang">
+      <g data-b="bawang merah"><use href="#g-merah" transform="translate(178 104) rotate(24)"/><use href="#g-merah" transform="translate(228 108) rotate(-52)"/><use href="#g-merah" transform="translate(132 128) rotate(-64)"/><use href="#g-merah" transform="translate(276 128) rotate(58)"/><use href="#g-merah" transform="translate(158 132) rotate(10)"/><use href="#g-merah" transform="translate(246 136) rotate(-14) scale(1.05)"/><use href="#g-merah" transform="translate(202 134) rotate(-28) scale(1.08)"/><use href="#g-merah" transform="translate(98 146) rotate(-100) scale(0.95)"/><use href="#g-merah" transform="translate(308 146) rotate(96) scale(0.95)"/><use href="#g-merah" transform="translate(140 150) rotate(34)"/><use href="#g-merah" transform="translate(222 152) rotate(64)"/><use href="#g-merah" transform="translate(272 152) rotate(20)"/><use href="#g-merah" transform="translate(180 154) rotate(-8)"/></g>
+      <g data-b="bawang putih"><use href="#g-putih" transform="translate(166 116) rotate(-10)"/><use href="#g-putih" transform="translate(240 118) rotate(12)"/><use href="#g-putih" transform="translate(106 144) rotate(-30)"/><use href="#g-putih" transform="translate(298 144) rotate(32)"/><use href="#g-putih" transform="translate(152 146) rotate(-6) scale(1.05)"/><use href="#g-putih" transform="translate(250 146) rotate(8) scale(1.05)"/><use href="#g-putih" transform="translate(202 142) scale(1.12)"/></g>
+      <g data-b="telur ayam"><use href="#g-telur" transform="translate(178 104) rotate(-14)"/><use href="#g-telur" transform="translate(226 104) rotate(20)"/><use href="#g-telur" transform="translate(130 136) rotate(-24)"/><use href="#g-telur" transform="translate(178 138) rotate(8)"/><use href="#g-telur" transform="translate(226 138) rotate(-10)"/><use href="#g-telur" transform="translate(274 136) rotate(26)"/><use href="#g-telur" transform="translate(94 156) rotate(-70) scale(.95)"/><use href="#g-telur" transform="translate(310 156) rotate(72) scale(.95)"/></g>
+      <g data-b="daging ayam"><use href="#g-ayam" transform="translate(238 116) rotate(-24) scale(1.12)"/><use href="#g-ayam" transform="translate(158 118) rotate(200) scale(1.12 -1.12)"/><use href="#g-ayam" transform="translate(196 146) rotate(-4) scale(1.22)"/></g>
+      <g data-b="beras medium"><path id="tumpuk" fill="#f8f5ea" d="M72 170C96 122 148 78 200 78S304 122 328 170Z"/><path fill="url(#g-butir)" d="M72 170C96 122 148 78 200 78S304 122 328 170Z"/><path fill="#cfc3a444" d="M200 78C252 78 304 122 328 170H250C262 134 236 96 200 78Z"/></g>
+      <g data-b="gula pasir"><path fill="#fffdf7" d="M116 170C96 132 126 104 176 98L160 68 184 76 200 64 218 76 242 66 226 98C276 104 304 132 284 170Z"/><path fill="url(#g-kristal)" d="M118 168C104 140 128 118 176 112H226C272 118 296 140 282 168Z"/><path fill="#d5162b" d="M172 92H230V101H172Z"/><path fill="none" stroke="#c9d6df" stroke-width="3" stroke-linecap="round" d="M128 156C122 138 134 124 152 118M262 116C276 124 282 136 278 150"/></g>
+      <g data-b="daging sapi"><path fill="#a81f2b" stroke="#f2d5c6" stroke-width="8" d="M92 164C76 132 104 106 146 110 170 88 226 92 238 116 254 140 240 166 214 168Z"/><path fill="#c22c37" stroke="#f2d5c6" stroke-width="8" d="M176 168C164 144 184 120 218 122 244 100 304 110 312 138 318 158 306 168 288 168Z"/><path fill="none" stroke="#f2d5c6" stroke-width="3.5" stroke-linecap="round" d="M116 138C132 130 146 140 160 130M128 154C142 148 150 156 164 150M210 146C226 138 240 150 256 140M226 160C244 152 262 162 286 152"/></g>
+     </g>
+     <path fill="#c3ccd4" d="M52 160H348L330 186Q326 192 316 192H84Q74 192 70 186Z"/><path fill="#eef2f5" d="M46 156H354V166H46Z"/>
+     <path fill="#7d8a96" d="M178 192H222V212H178Z"/>
+     <path fill="#7fc7b6" d="M96 208H304Q322 208 326 226L352 452Q354 466 340 466H60Q46 466 48 452L74 226Q78 208 96 208Z"/><path fill="#5ba898" d="M326 226L352 452Q354 466 340 466H300Q322 330 304 208 322 208 326 226Z"/>
+     <path fill="#3f4b56" d="M72 466H116V476H72ZM284 466H328V476H284Z"/>
+     <circle cx="200" cy="322" r="120" fill="#8d99a5"/><circle cx="200" cy="322" r="114" fill="#fff"/>
+     <g id="busur"></g>
+     <text id="kata" x="200" y="398" text-anchor="middle" font-size="30" font-weight="800" fill="#0d2240"></text>
+     <g class="jarum" id="jarum"><path fill="#d5162b" d="M196 346L198 226H202L204 346Z"/></g><circle cx="200" cy="322" r="11" fill="#0d2240"/>
+     <g id="tulisan" text-anchor="middle" font-size="15" font-weight="600" fill="#0d2240" stroke="#fff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><text x="200" y="265">biasa</text><text x="148" y="311">−25%</text><text x="252" y="311">+25%</text><text x="163" y="364">−50%</text><text x="237" y="364">+50%</text></g>
+    </svg>
+   </div>
+   <p class="hasil" id="hasil" aria-live="polite"></p>
+   <p class="kecil" id="asal"></p>
+  </div>
+ </div>
+</section>
+
+<section class="bagian isi kelanjutan">
+ <div id="peluang">
+  <h2>Sebulan kemudian, biasanya begini</h2>
+  <div class="kotak" id="kotak" aria-hidden="true"></div>
+  <ul class="kunci" id="kunci"></ul>
+  <p class="kecil" id="yakin"></p>
+ </div>
+ <div>
+  <h2 id="judul-grafik"></h2>
+  <svg id="grafik" role="img" tabindex="0"></svg>
+  <p id="baca" aria-live="polite"></p>
+  <details><summary>Lihat angkanya</summary><div class="gulir"><table><thead><tr><th>Bulan<th>Harga per kg</thead><tbody id="angka"></tbody></table></div></details>
+ </div>
+</section>
+
+<section class="tandai"><div class="isi bagian">
+ <h2 id="judul-tandai"></h2>
+ <p id="ket-tandai"></p>
+ <fieldset><legend>Kota yang ditandai untuk</legend><div class="pilih">
+  <label><input type="radio" id="t1" name="tandai" value="bawang merah" checked>Bawang merah</label>
+  <label><input type="radio" id="t2" name="tandai" value="bawang putih">Bawang putih</label>
+  <label><input type="radio" id="t3" name="tandai" value="telur ayam">Telur</label>
+  <label><input type="radio" id="t4" name="tandai" value="daging ayam">Ayam</label>
+ </div></fieldset>
+ <p id="kotaku"></p>
+ <ul class="kota" id="daftar"></ul>
+ <div class="gulir" id="nilai"></div>
+</div></section>
+
+<section class="bagian isi">
+ <h2>Lebih baik dari asal tebak, tapi masih sering meleset</h2>
+ <p style="max-width:68ch;margin-top:12px">Aturannya diuji ulang pada 21 bulan antara Desember 2024 dan November 2026. Tiap kali, ia hanya boleh melihat data sampai bulan itu, lalu tebakannya dicocokkan dengan harga sebulan kemudian.</p>
+ <div class="dua-rapor" id="rapor"></div>
+ <details><summary>Apakah angka peluangnya bisa dipercaya?</summary>
+  <p class="kecil">Kalau aplikasi bilang 40%, seharusnya sekitar 40 dari 100 kejadian benar terjadi. Ini hasil ujinya.</p>
+  <div class="gulir"><table><thead><tr><th>Bahan dan label<th>Kejadian<th>Naik, diramal<th>Naik, nyata<th>Turun, diramal<th>Turun, nyata</thead><tbody id="tabel-uji"></tbody></table></div>
+ </details>
+</section>
+
+<section class="bagian isi" style="padding-top:0">
+ <h2>Cara menghitung, dan yang belum bisa dijawab</h2>
+ <div class="batas">
+  <div><h3>Harga biasa</h3><p>Nilai tengah harga 12 bulan terakhir di kota yang sama. Disebut murah atau mahal kalau selisihnya termasuk seperlima terjauh sejak 2020 untuk bahan itu, dan paling sedikit 5%.</p></div>
+  <div><h3>Peluang</h3><p>Dihitung dari semua kejadian di 111 kota dan kabupaten dengan bahan dan label yang sama, lalu dilihat harganya sebulan kemudian.</p></div>
+  <div><h3>Kenaikan serentak tidak tertebak</h3><p>Ada bulan ketika lebih dari 70% kota naik bersamaan. Harga bulan sebelumnya hampir tidak memberi petunjuk kapan itu terjadi.</p></div>
+  <div><h3>Datanya telat, dan cabai belum ada</h3><p>Data WFP terbit beberapa minggu sampai beberapa bulan kemudian, dan pernah tertinggal lebih dari setahun, jadi harga hari ini perlu kamu ketik sendiri. Data cabai kosong dari Juni 2024 sampai Juni 2026.</p></div>
+ </div>
+</section>
+</main>
+<footer><div class="isi">
+ <p>Data: <a href="https://data.humdata.org/dataset/wfp-food-prices-for-indonesia">Indonesia – Food Prices</a> dari World Food Programme (<a href="https://creativecommons.org/licenses/by/3.0/igo/">CC BY-IGO</a>), yang mengolah data BPS dan PIHPS Bank Indonesia. Harga di sini rata-rata pasar per kota. WFP tidak terlibat dalam aplikasi ini.</p>
+ <p>Dibuat <a href="https://candraasmarul.github.io">Candra Asmarul</a> dengan bantuan Claude (AI).</p>
+</div></footer>
+<noscript><p class="isi">Halaman ini butuh JavaScript untuk menghitung.</p></noscript>
+<script src="data.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id), svg = (t, a) => { const e = document.createElementNS("http://www.w3.org/2000/svg", t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+const buat = (t, isi, kelas) => { const e = document.createElement(t); e.append(isi); if (kelas) e.className = kelas; return e; };
+const rp = n => "Rp" + Math.round(n).toLocaleString("id-ID"), persen = x => Math.round(Math.abs(x) * 100) + "%";
+const namaBulan = (b, m = "long") => new Date(b + "-01T00:00").toLocaleDateString("id-ID", { month: m, year: m === "long" ? "numeric" : "2-digit" });
+const kapital = s => s[0].toUpperCase() + s.slice(1), pendek = k => k.split(", ")[0];
+const ingat = (k, v) => { try { return v === undefined ? localStorage.getItem(k) : localStorage.setItem(k, v); } catch { return null; } };
+const JANGKAUAN = .5, SUDUT = 135, PUSAT = [200, 322];   // jarum: -50% sampai +50% dari harga biasa
+
+// ---------- isi pilihan ----------
+let grup;
+DATA.kota.forEach((k, i) => {
+  const [kota, prov] = k.split(", ");
+  if (grup?.label !== prov) { grup = document.createElement("optgroup"); grup.label = prov; $("kota").append(grup); }
+  grup.append(new Option(kota, i));
+});
+$("kota").value = Math.max(0, DATA.kota.indexOf(ingat("kota") || "Kota Bandung, Jawa Barat"));
+const dulu = [...document.getElementsByName("bahan")].find(r => r.value === ingat("bahan")); if (dulu) dulu.checked = true;
+const bahan = () => document.querySelector("[name=bahan]:checked").value, kota = () => +$("kota").value;
+const hargaDiketik = () => +$("harga").value.replace(/\D/g, "");
+
+function pakaiHargaTerakhir() {
+  const h = DATA.bahan[bahan()].harga[kota()], j = h.findLastIndex(x => x);
+  $("harga").value = j < 0 ? "" : h[j].toLocaleString("id-ID");
+  $("asal").textContent = j < 0 ? "" : `Angka awal di papan adalah harga terakhir di data, ${namaBulan(DATA.bulan[j])}. Ganti dengan harga yang kamu lihat.`;
+}
+
+// ---------- timbangan ----------
+const titik = (r, s) => [PUSAT[0] + r * Math.sin(s * Math.PI / 180), PUSAT[1] - r * Math.cos(s * Math.PI / 180)].map(x => x.toFixed(1)).join(" ");
+const sudut = p => Math.max(-1, Math.min(1, p / JANGKAUAN)) * SUDUT;
+function gambarDial([bawah, atas]) {
+  const g = $("busur"), pita = (a, b, w) => g.append(svg("path", { d: `M${titik(97, a)}A97 97 0 ${b - a > 180 ? 1 : 0} 1 ${titik(97, b)}`, fill: "none", stroke: w, "stroke-width": 18 }));
+  g.replaceChildren();
+  pita(-SUDUT, sudut(bawah), "#1560bd"); pita(sudut(bawah), sudut(atas), "#d3dbe2"); pita(sudut(atas), SUDUT, "#f2661f");
+  for (let p = -50; p <= 50; p += 5) g.append(svg("path", { d: `M${titik(86, sudut(p / 100))}L${titik(p % 25 ? 80 : 74, sudut(p / 100))}`, stroke: "#0d2240", "stroke-width": p % 25 ? 1.5 : 3 }));
+}
+
+// ---------- jawaban ----------
+function jawab() {
+  const b = bahan(), k = kota(), d = DATA.bahan[b], biasa = d.biasa[k], h = hargaDiketik(), nama = pendek(DATA.kota[k]), p = h / biasa - 1;
+  let label = "", kata = "", teks = [];
+  if (!biasa) teks = [`Data ${b} di ${nama} belum cukup untuk menghitung harga biasa. Coba kota lain di provinsi yang sama.`];
+  else if (!h) teks = ["Ketik harga per kilogram di papan."];
+  else if (p < -.6 || p > 1.5) { kata = "Cek lagi"; teks = [`${rp(h)} jauh sekali dari harga biasa di ${nama}, ${rp(biasa)}/kg. Mungkin itu harga per ons, per seperempat, atau per ikat?`]; }
+  else {
+    label = p <= d.batas[0] ? "murah" : p > d.batas[1] ? "mahal" : "wajar"; kata = kapital(label);
+    teks = [buat("b", kata + ". "), Math.abs(p) < .005 ? `${rp(h)} sama dengan harga biasa di ${nama}.` : `${rp(h)} itu ${persen(p)} di ${p < 0 ? "bawah" : "atas"} harga biasa di ${nama}, yaitu ${rp(biasa)}/kg.`];
+  }
+  $("terpal").className = "terpal " + label;
+  $("kata").textContent = kata; $("hasil").replaceChildren(...teks);
+  $("jarum").style.transform = `rotate(${biasa && h ? sudut(p) : 0}deg)`;
+  $("peluang").hidden = !label;
+  if (label) gambarPeluang(b, label, d.peluang[label], DATA.uji[b].label[label]);
+  gambarGrafik(b, k, d, biasa, h && Math.abs(p) <= 1.5 ? h : 0);
+}
+
+function gambarPeluang(b, label, [n, bulan, naik, turun], uji) {
+  const N = Math.round(naik * 100), T = Math.round(turun * 100), isi = [["turun lebih dari 10%", T, "--turun"], ["kurang lebih tetap", 100 - N - T, "--tetap"], ["naik lebih dari 10%", N, "--naik"]];
+  $("kotak").replaceChildren(...isi.flatMap(([, j, w]) => Array.from({ length: j }, () => { const e = document.createElement("i"); e.style.setProperty("--w", `var(${w})`); return e; })));
+  $("kunci").replaceChildren(...isi.map(([t, j, w]) => { const li = document.createElement("li"), i = document.createElement("i"); i.style.setProperty("--w", `var(${w})`); li.append(i, buat("b", j), t); return li; }));
+  const arah = label === "mahal" ? ["turun", 3, 4] : ["naik", 1, 2];
+  $("yakin").textContent = `Dari tiap 100 kejadian waktu ${b} ${label}. Dihitung dari ${n.toLocaleString("id-ID")} kejadian di ${bulan} bulan berbeda sejak 2020.` +
+    (uji && uji[0] >= 100 ? ` Waktu diuji pada 2024 sampai 2026, peluang ${arah[0]} untuk keadaan ini diramal ${persen(uji[arah[1]])}, kenyataannya ${persen(uji[arah[2]])}.` : "");
+}
+
+// ---------- grafik 2 tahun ----------
+function gambarGrafik(b, k, d, biasa, kini) {
+  const g = $("grafik"), L = g.clientWidth, T = 250, kiri = 56, kanan = L - 62, atas = 12, bawah = T - 28, h = d.harga[k], ada = h.filter(x => x), nama = pendek(DATA.kota[k]);
+  $("judul-grafik").textContent = `Harga ${b} di ${nama}`; g.replaceChildren();
+  $("angka").replaceChildren(...DATA.bulan.map((m, i) => { const tr = document.createElement("tr"); tr.append(buat("td", namaBulan(m)), buat("td", h[i] ? rp(h[i]) : "tidak ada data")); return tr; }).reverse());
+  if (!ada.length) { $("baca").textContent = "Belum ada data."; return; }
+  const garis = biasa ? d.batas.map(x => biasa * (1 + x)) : [], semua = [...ada, ...garis, ...(kini ? [kini] : [])], min = Math.min(...semua) * .95, maks = Math.max(...semua) * 1.05;
+  const x = i => kiri + (kanan - kiri) * i / (h.length - 1), y = v => bawah - (bawah - atas) * (v - min) / (maks - min);
+  if (biasa) {
+    g.append(svg("rect", { x: kiri, width: kanan - kiri, y: atas, height: Math.max(0, y(garis[1]) - atas), fill: "var(--naik)", opacity: .13 }), svg("rect", { x: kiri, width: kanan - kiri, y: y(garis[0]), height: Math.max(0, bawah - y(garis[0])), fill: "var(--turun)", opacity: .13 }),
+      svg("path", { d: `M${kiri} ${y(biasa)}H${kanan}`, stroke: "var(--redup)", "stroke-dasharray": "4 4" }));
+    for (const [t, v] of [["mahal", (garis[1] + maks) / 2], ["biasa", biasa], ["murah", (garis[0] + min) / 2]]) { const e = svg("text", { x: kanan + 13, y: y(v) + 4 }); e.textContent = t; if (t === "biasa" || (t === "mahal" ? y(garis[1]) - atas : bawah - y(garis[0])) > 14) g.append(e); }
+  }
+  const langkah = [500, 1000, 2000, 5000, 10000, 20000, 50000].find(s => (maks - min) / s <= 5);
+  for (let v = Math.ceil(min / langkah) * langkah; v <= maks; v += langkah) { const e = svg("text", { x: kiri - 8, y: y(v) + 4, "text-anchor": "end" }); e.textContent = v.toLocaleString("id-ID"); g.append(e); }
+  DATA.bulan.forEach((m, i) => { if (/-(01|07)$/.test(m)) { const e = svg("text", { x: x(i), y: T - 8, "text-anchor": "middle" }); e.textContent = namaBulan(m, "short"); g.append(e); } });
+  let jalur = "", sambung = false; h.forEach((v, i) => { if (v) jalur += `${sambung ? "L" : "M"}${x(i).toFixed(1)} ${y(v).toFixed(1)}`; sambung = !!v; });
+  g.append(svg("path", { d: jalur, fill: "none", stroke: "var(--ink)", "stroke-width": 2, "stroke-linejoin": "round" }));
+  h.forEach((v, i) => { if (v && !h[i - 1] && !h[i + 1]) g.append(svg("circle", { cx: x(i), cy: y(v), r: 2.5, fill: "var(--ink)" })); });
+  if (kini) g.append(svg("circle", { cx: kanan, cy: y(kini), r: 7, fill: "#cfa873", stroke: "var(--ink)", "stroke-width": 2 }));
+  const tanda = svg("g", {}), tegak = svg("path", { stroke: "var(--redup)" }), bulat = svg("circle", { r: 4.5, fill: "var(--ink)", stroke: "var(--bg)", "stroke-width": 2 }); tanda.append(tegak, bulat); g.append(tanda);
+  let pilih = h.findLastIndex(v => v);
+  const lihat = i => { pilih = i; const v = h[i]; tegak.setAttribute("d", `M${x(i)} ${atas}V${bawah}`); bulat.setAttribute("cx", x(i)); bulat.setAttribute("cy", y(v || min)); bulat.style.display = v ? "" : "none"; $("baca").textContent = `${namaBulan(DATA.bulan[i])}: ${v ? rp(v) : "tidak ada data"}`; };
+  lihat(pilih);
+  g.setAttribute("aria-label", `Grafik harga ${b} di ${nama}, ${namaBulan(DATA.bulan[0])} sampai ${namaBulan(DATA.bulan.at(-1))}. Terendah ${rp(Math.min(...ada))}, tertinggi ${rp(Math.max(...ada))}. Tombol panah memilih bulan.`);
+  g.onpointermove = g.onpointerdown = e => lihat(Math.max(0, Math.min(h.length - 1, Math.round((e.clientX - g.getBoundingClientRect().left - kiri) / (kanan - kiri) * (h.length - 1)))));
+  g.onkeydown = e => { const s = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (s) { e.preventDefault(); lihat(Math.max(0, Math.min(h.length - 1, pilih + s))); } };
+}
+
+// ---------- catatan peringatan ----------
+const catatan = DATA.catatan.at(-1), dinilai = DATA.catatan.filter(c => Object.values(c.bahan).some(b => b.hasil));
+function gambarTandai() {
+  const b = document.querySelector("[name=tandai]:checked").value, c = catatan.bahan[b], k = DATA.kota[kota()], kena = c.kota.includes(k);
+  $("judul-tandai").textContent = `Peringatan untuk ${namaBulan(catatan.target)}`;
+  $("ket-tandai").textContent = `Dicatat ${new Date(catatan.dicatat + "T00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" })}, sebelum harganya diketahui, dari data ${namaBulan(c.dasar)}. Tiap bahan ada ${c.kota.length} kota yang harganya paling jauh di bawah harga biasa, jadi paling berpeluang naik lebih dari 10%. ${c.hasil ? "" : "Hasilnya ditulis di sini, benar atau salah, setelah datanya terbit."}`;
+  $("kotaku").textContent = `${pendek(k)} ${kena ? "termasuk yang ditandai" : "tidak ditandai"} untuk ${b}.`;
+  $("daftar").replaceChildren(...c.kota.map(n => buat("li", pendek(n), n === k ? "ini" : "")));
+}
+if (dinilai.length) {
+  const t = document.createElement("table"), kepala = t.createTHead().insertRow(); kepala.append(...["Bulan dan bahan", "Kota ditandai yang naik", "Semua kota yang naik"].map(x => buat("th", x)));
+  for (const c of dinilai) for (const [b, { hasil: r }] of Object.entries(c.bahan)) if (r) t.append(Object.assign(document.createElement("tr"), {})), t.lastChild.append(buat("td", `${namaBulan(c.target)}, ${b}`), buat("td", `${r[0]} dari ${r[1]} (${persen(r[0] / r[1])})`), buat("td", `${r[2]} dari ${r[3]} (${persen(r[2] / r[3])})`));
+  $("nilai").append(buat("h3", "Hasil catatan sebelumnya"), t);
+}
+
+// ---------- rapor ----------
+const gejolak = Object.keys(catatan.bahan);
+for (const [arah, judul, w] of [["naik", "Kota yang harganya paling jauh di bawah harga biasa: berapa persen naik lebih dari 10% sebulan kemudian?", "--naik"], ["turun", "Kota yang harganya paling jauh di atas harga biasa: berapa persen turun lebih dari 10% sebulan kemudian?", "--turun"]]) {
+  const kolom = document.createElement("div"), tabel = buat("div", "", "batang"), kunci = buat("ul", "", "kunci");
+  const garis = (n, warna, kelas) => { const s = buat("span", persen(n), kelas); s.style.setProperty("--n", n * 100); s.style.setProperty("--w", `var(${warna})`); return s; };
+  for (const b of gejolak) { const [a, s] = DATA.uji[b][arah], dua = document.createElement("div"); dua.append(garis(a, w, "utama"), garis(s, "--tetap")); tabel.append(buat("strong", kapital(b)), dua); }
+  for (const [t, warna] of [[`${DATA.tanda} kota yang ditandai`, w], ["semua kota", "--tetap"]]) { const li = document.createElement("li"), i = document.createElement("i"); i.style.setProperty("--w", `var(${warna})`); li.append(i, t); kunci.append(li); }
+  kunci.style.margin = "10px 0 0"; kolom.append(buat("h3", judul), kunci, tabel); $("rapor").append(kolom);
+}
+for (const b of gejolak) for (const [l, u] of Object.entries(DATA.uji[b].label)) { const tr = document.createElement("tr"); tr.append(buat("td", `${kapital(b)}, ${l}`), buat("td", u[0].toLocaleString("id-ID")), ...u.slice(1).map(v => buat("td", persen(v)))); $("tabel-uji").append(tr); }
+
+// ---------- kejadian ----------
+function ganti() {
+  const b = bahan(); ingat("bahan", b); ingat("kota", DATA.kota[kota()]);
+  document.querySelectorAll("#barang g[data-b]").forEach(g => g.style.display = g.dataset.b === b ? "" : "none");
+  const t = [...document.getElementsByName("tandai")].find(r => r.value === b); if (t) t.checked = true;
+  gambarDial(DATA.bahan[b].batas); pakaiHargaTerakhir(); jawab(); gambarTandai();
+}
+document.getElementsByName("bahan").forEach(r => r.addEventListener("change", ganti));
+document.getElementsByName("tandai").forEach(r => r.addEventListener("change", gambarTandai));
+$("kota").addEventListener("change", ganti);
+$("harga").addEventListener("input", e => {
+  const el = e.target, sisa = el.value.slice(el.selectionStart).replace(/\D/g, "").length, n = hargaDiketik();
+  el.value = n ? n.toLocaleString("id-ID") : ""; let c = el.value.length; for (let s = sisa; s > 0 && c > 0; c--) if (/\d/.test(el.value[c - 1])) s--;   // kursor tetap di tempatnya
+  el.setSelectionRange(c, c); $("asal").textContent = ""; jawab();
+});
+$("harga").addEventListener("focus", e => e.target.select());
+$("atur").addEventListener("submit", e => e.preventDefault());
+ganti();
+const amati = new ResizeObserver(jawab); amati.observe($("grafik"));
+}
+</script>
+</body>
+</html>

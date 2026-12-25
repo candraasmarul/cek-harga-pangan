@@ -1,0 +1,429 @@
+dicatat,bulan_dasar,bahan,kota,harga_dasar,posisi,label,peluang_naik,ditandai
+2026-12-25,2026-11,bawang merah,"Kab. Aceh Barat, Aceh",32250.0,-0.1677,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Banggai, Sulawesi Tengah",39000.0,-0.1333,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Banyumas, Jawa Tengah",36750.0,-0.2576,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kab. Banyuwangi, Jawa Timur",28500.0,-0.245,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Belitung, Kepulauan Bangka Belitung",43500.0,-0.2091,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Bone, Sulawesi Selatan",33750.0,-0.1562,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Boyolali, Jawa Tengah",31750.0,-0.2529,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kab. Buleleng, Bali",24500.0,-0.2576,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kab. Bulukumba, Sulawesi Selatan",27500.0,-0.1538,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Bulungan, Kalimantan Utara",42000.0,-0.16,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Bungo, Jambi",29000.0,-0.1714,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Cilacap, Jawa Tengah",28250.0,-0.2566,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kab. Cirebon, Jawa Barat",30000.0,-0.2547,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kab. Gorontalo, Gorontalo",45000.0,-0.0526,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kab. Indragiri Hilir, Riau",27250.0,-0.2214,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Jayapura, Papua",62000.0,-0.0729,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kab. Jayawijaya, Papua",78750.0,-0.0079,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kab. Jember, Jawa Timur",29000.0,-0.272,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kab. Kampar, Riau",31500.0,-0.0597,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kab. Karanganyar, Jawa Tengah",30000.0,-0.2308,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Klaten, Jawa Tengah",26750.0,-0.327,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kab. Kotabaru, Kalimantan Selatan",35000.0,-0.125,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kab. Kotawaringin Timur, Kalimantan Tengah",35750.0,-0.2099,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Kudus, Jawa Tengah",33500.0,-0.2118,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Lombok Timur, Nusa Tenggara Barat",27500.0,-0.3125,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kab. Majene, Sulawesi Barat",40000.0,0.0,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kab. Maluku Tenggara, Maluku",45000.0,-0.1429,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Mamuju, Sulawesi Barat",37500.0,-0.0909,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kab. Manokwari, Papua Barat",55000.0,-0.12,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kab. Merauke, Papua",43750.0,-0.2784,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kab. Mimika, Papua",61250.0,-0.0392,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kab. Nabire, Papua",62500.0,-0.115,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kab. Polewali Mandar, Sulawesi Barat",40000.0,0.0,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kab. Sikka, Nusa Tenggara Timur",35000.0,-0.2222,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Sintang, Kalimantan Barat",40750.0,-0.1554,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Sragen, Jawa Tengah",30500.0,-0.2179,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Sukoharjo, Jawa Tengah",28000.0,-0.3212,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kab. Sumba Timur, Nusa Tenggara Timur",35000.0,-0.2222,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Sumbawa, Nusa Tenggara Barat",25000.0,-0.3333,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kab. Sumenep, Jawa Timur",31000.0,-0.2439,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Tabalong, Kalimantan Selatan",35000.0,-0.1463,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Tasikmalaya, Jawa Barat",31500.0,-0.2125,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kab. Wonogiri, Jawa Tengah",28000.0,-0.2583,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kota Ambon, Maluku",36250.0,-0.1944,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Balikpapan, Kalimantan Timur",40000.0,-0.1899,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Banda Aceh, Aceh",28750.0,-0.2484,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Bandar Lampung, Lampung",32500.0,-0.2073,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Bandung, Jawa Barat",35000.0,-0.2,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Banjarmasin, Kalimantan Selatan",31750.0,-0.1859,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Bau-Bau, Sulawesi Tenggara",38750.0,-0.1507,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Bekasi, Jawa Barat",36250.0,-0.1944,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Bengkulu, Bengkulu",42000.0,0.0,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Bima, Nusa Tenggara Barat",22500.0,-0.3571,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kota Blitar, Jawa Timur",28250.0,-0.1812,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Bogor, Jawa Barat",34500.0,-0.2247,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Bukittinggi, Sumatera Barat",29750.0,-0.2468,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Cilegon, Banten",34750.0,-0.2278,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Cirebon, Jawa Barat",30500.0,-0.2606,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kota Denpasar, Bali",27500.0,-0.2466,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Depok, Jawa Barat",37500.0,-0.3182,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kota Dumai, Riau",34750.0,-0.0974,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Gorontalo, Gorontalo",38500.0,-0.1676,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Gunungsitoli, Sumatera Utara",33750.0,-0.1562,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Jakarta Selatan, DKI Jakarta",37500.0,-0.2424,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Jakarta Timur, DKI Jakarta",39050.0,-0.1779,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Jambi, Jambi",30500.0,-0.1348,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Jayapura, Papua",57500.0,-0.0213,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Kediri, Jawa Timur",30000.0,-0.2283,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Kendari, Sulawesi Tenggara",40000.0,-0.1579,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Kotamobagu, Sulawesi Utara",41250.0,-0.175,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Kupang, Nusa Tenggara Timur",20000.0,-0.4667,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kota Lhokseumawe, Aceh",28000.0,-0.1942,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Lubuklinggau, Sumatera Selatan",29000.0,-0.2368,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Madiun, Jawa Timur",30000.0,-0.2661,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kota Makassar, Sulawesi Selatan",33750.0,-0.1562,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Malang, Jawa Timur",33500.0,-0.2556,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kota Manado, Sulawesi Utara",38750.0,-0.0936,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Mataram, Nusa Tenggara Barat",27750.0,-0.255,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kota Medan, Sumatera Utara",31100.0,-0.0547,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Metro, Lampung",27750.0,-0.2183,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Padang, Sumatera Barat",30500.0,-0.1254,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Padangsidimpuan, Sumatera Utara",36000.0,-0.1,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Palangka Raya, Kalimantan Tengah",37250.0,-0.1131,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Palembang, Sumatera Selatan",35500.0,-0.1696,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Palopo, Sulawesi Selatan",40000.0,0.0,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Palu, Sulawesi Tengah",39250.0,-0.1737,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Pangkalpinang, Kepulauan Bangka Belitung",34250.0,-0.1595,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Parepare, Sulawesi Selatan",37500.0,-0.0506,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Pekanbaru, Riau",34333.0,-0.0237,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Pematangsiantar, Sumatera Utara",29000.0,-0.1439,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Pontianak, Kalimantan Barat",39500.0,-0.0217,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Probolinggo, Jawa Timur",30000.0,-0.25,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Semarang, Jawa Tengah",29500.0,-0.2436,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Serang, Banten",36500.0,-0.2151,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Sibolga, Sumatera Utara",37000.0,-0.039,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Singkawang, Kalimantan Barat",40750.0,-0.0468,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Sorong, Papua Barat",50000.0,-0.0909,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Sukabumi, Jawa Barat",33000.0,-0.175,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Surabaya, Jawa Timur",32500.0,-0.1613,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Surakarta, Jawa Tengah",29500.0,-0.2892,murah,0.569,True
+2026-12-25,2026-11,bawang merah,"Kota Tangerang, Banten",35000.0,-0.2391,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Tarakan, Kalimantan Utara",39000.0,-0.1236,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Tasikmalaya, Jawa Barat",33750.0,-0.1667,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Tegal, Jawa Tengah",35000.0,-0.1515,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Ternate, Maluku Utara",57500.0,-0.098,wajar,0.319,False
+2026-12-25,2026-11,bawang merah,"Kota Tual, Maluku",40000.0,-0.2381,murah,0.569,False
+2026-12-25,2026-11,bawang merah,"Kota Yogyakarta, DI Yogyakarta",38250.0,-0.1105,wajar,0.319,False
+2026-12-25,2026-11,bawang putih,"Kab. Aceh Barat, Aceh",37000.0,-0.0327,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Banggai, Sulawesi Tengah",39000.0,-0.0824,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kab. Banyumas, Jawa Tengah",42750.0,0.0688,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Banyuwangi, Jawa Timur",27000.0,-0.0847,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kab. Belitung, Kepulauan Bangka Belitung",36750.0,-0.0392,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Bone, Sulawesi Selatan",33750.0,-0.094,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kab. Boyolali, Jawa Tengah",37250.0,0.0719,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Buleleng, Bali",28750.0,-0.0574,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Bulukumba, Sulawesi Selatan",35000.0,-0.0541,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Bulungan, Kalimantan Utara",42000.0,-0.0667,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kab. Bungo, Jambi",37750.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Cilacap, Jawa Tengah",36750.0,0.0576,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Cirebon, Jawa Barat",44250.0,0.0663,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Gorontalo, Gorontalo",40000.0,-0.0588,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kab. Indragiri Hilir, Riau",33500.0,-0.1067,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kab. Jayapura, Papua",46250.0,-0.0976,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kab. Jayawijaya, Papua",67500.0,0.0189,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Jember, Jawa Timur",26333.0,-0.076,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kab. Kampar, Riau",32500.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Karanganyar, Jawa Tengah",35500.0,0.0519,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Klaten, Jawa Tengah",35250.0,0.0368,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Kotabaru, Kalimantan Selatan",35000.0,-0.0789,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kab. Kotawaringin Timur, Kalimantan Tengah",36250.0,-0.0203,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Kudus, Jawa Tengah",38250.0,0.0132,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Lombok Timur, Nusa Tenggara Barat",35000.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Majene, Sulawesi Barat",40000.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Maluku Tenggara, Maluku",47500.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Mamuju, Sulawesi Barat",37500.0,-0.0506,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Manokwari, Papua Barat",52500.0,-0.0455,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Merauke, Papua",42500.0,-0.0685,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kab. Mimika, Papua",58750.0,0.0217,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Nabire, Papua",55000.0,-0.1111,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kab. Polewali Mandar, Sulawesi Barat",40000.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Sikka, Nusa Tenggara Timur",38750.0,-0.1389,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kab. Sintang, Kalimantan Barat",37750.0,-0.1118,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kab. Sragen, Jawa Tengah",35750.0,0.007,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Sukoharjo, Jawa Tengah",36000.0,0.0286,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Sumba Timur, Nusa Tenggara Timur",47500.0,-0.05,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Sumbawa, Nusa Tenggara Barat",35000.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kab. Sumenep, Jawa Timur",27750.0,-0.1048,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kab. Tabalong, Kalimantan Selatan",31500.0,-0.125,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kab. Tasikmalaya, Jawa Barat",33250.0,-0.0699,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kab. Wonogiri, Jawa Tengah",35500.0,0.029,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Ambon, Maluku",36250.0,-0.0938,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kota Balikpapan, Kalimantan Timur",40000.0,-0.0588,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kota Banda Aceh, Aceh",35750.0,-0.0467,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Bandar Lampung, Lampung",31250.0,-0.0809,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kota Bandung, Jawa Barat",41250.0,-0.0571,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Banjarmasin, Kalimantan Selatan",35500.0,-0.0139,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Bau-Bau, Sulawesi Tenggara",45000.0,-0.027,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Bekasi, Jawa Barat",36250.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Bengkulu, Bengkulu",38750.0,-0.019,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Bima, Nusa Tenggara Barat",35000.0,-0.125,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kota Blitar, Jawa Timur",26250.0,-0.1213,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kota Bogor, Jawa Barat",33750.0,-0.0288,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Bukittinggi, Sumatera Barat",36750.0,-0.0361,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Cilegon, Banten",37500.0,-0.0625,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kota Cirebon, Jawa Barat",44750.0,0.0407,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Denpasar, Bali",30250.0,-0.097,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kota Depok, Jawa Barat",43250.0,-0.0114,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Dumai, Riau",34000.0,-0.0216,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Gorontalo, Gorontalo",37500.0,-0.0909,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kota Gunungsitoli, Sumatera Utara",38750.0,-0.1143,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kota Jakarta Selatan, DKI Jakarta",45000.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Jakarta Timur, DKI Jakarta",43450.0,-0.0069,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Jambi, Jambi",29000.0,-0.0492,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Jayapura, Papua",48750.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Kediri, Jawa Timur",27250.0,-0.0802,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kota Kendari, Sulawesi Tenggara",46250.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Kotamobagu, Sulawesi Utara",41250.0,-0.1081,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kota Kupang, Nusa Tenggara Timur",42500.0,0.0303,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Lhokseumawe, Aceh",29500.0,-0.0635,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kota Lubuklinggau, Sumatera Selatan",28000.0,-0.2113,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kota Madiun, Jawa Timur",28250.0,-0.0661,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kota Makassar, Sulawesi Selatan",35250.0,-0.0208,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Malang, Jawa Timur",31000.0,-0.0462,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Manado, Sulawesi Utara",35000.0,-0.0476,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Mataram, Nusa Tenggara Barat",29000.0,-0.072,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kota Medan, Sumatera Utara",30800.0,-0.0552,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Metro, Lampung",39000.0,0.1064,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Padang, Sumatera Barat",29500.0,-0.0445,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Padangsidimpuan, Sumatera Utara",35500.0,-0.0658,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kota Palangka Raya, Kalimantan Tengah",36500.0,-0.0875,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kota Palembang, Sumatera Selatan",36500.0,-0.0759,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kota Palopo, Sulawesi Selatan",40000.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Palu, Sulawesi Tengah",41250.0,-0.0571,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Pangkalpinang, Kepulauan Bangka Belitung",34250.0,-0.0486,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Parepare, Sulawesi Selatan",38750.0,-0.0373,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Pekanbaru, Riau",32333.0,-0.0762,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kota Pematangsiantar, Sumatera Utara",30000.0,-0.04,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Pontianak, Kalimantan Barat",32875.0,-0.0607,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kota Probolinggo, Jawa Timur",27000.0,-0.1,murah,0.188,True
+2026-12-25,2026-11,bawang putih,"Kota Semarang, Jawa Tengah",36500.0,0.0429,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Serang, Banten",37000.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Sibolga, Sumatera Utara",34500.0,-0.0483,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Singkawang, Kalimantan Barat",36000.0,-0.0137,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Sorong, Papua Barat",47500.0,-0.05,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Sukabumi, Jawa Barat",31500.0,-0.0667,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kota Surabaya, Jawa Timur",35750.0,0.0288,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Surakarta, Jawa Tengah",38000.0,0.1343,mahal,0.175,False
+2026-12-25,2026-11,bawang putih,"Kota Tangerang, Banten",38250.0,-0.0129,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Tarakan, Kalimantan Utara",39750.0,0.053,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Tasikmalaya, Jawa Barat",33000.0,-0.0769,murah,0.188,False
+2026-12-25,2026-11,bawang putih,"Kota Tegal, Jawa Tengah",36250.0,-0.0333,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Ternate, Maluku Utara",56500.0,-0.0174,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Tual, Maluku",42500.0,0.0,wajar,0.113,False
+2026-12-25,2026-11,bawang putih,"Kota Yogyakarta, DI Yogyakarta",43250.0,0.0237,wajar,0.113,False
+2026-12-25,2026-11,telur ayam,"Kab. Aceh Barat, Aceh",28575.0,-0.0562,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Banggai, Sulawesi Tengah",29250.0,-0.0488,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kab. Banyumas, Jawa Tengah",22875.0,-0.1449,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kab. Banyuwangi, Jawa Timur",23250.0,-0.1308,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kab. Belitung, Kepulauan Bangka Belitung",32600.0,-0.0269,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kab. Bone, Sulawesi Selatan",24625.0,-0.0837,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Boyolali, Jawa Tengah",22500.0,-0.1346,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kab. Buleleng, Bali",28075.0,-0.0475,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kab. Bulukumba, Sulawesi Selatan",23875.0,-0.0701,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Bulungan, Kalimantan Utara",29750.0,-0.0442,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kab. Bungo, Jambi",25500.0,-0.0727,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Cilacap, Jawa Tengah",23750.0,-0.1324,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kab. Cirebon, Jawa Barat",24500.0,-0.123,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kab. Gorontalo, Gorontalo",32000.0,-0.0588,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Indragiri Hilir, Riau",29500.0,-0.0635,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Jayapura, Papua",33500.0,-0.053,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Jayawijaya, Papua",43750.0,-0.0728,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Jember, Jawa Timur",22417.0,-0.1433,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kab. Kampar, Riau",27500.0,-0.1013,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Karanganyar, Jawa Tengah",22750.0,-0.1165,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kab. Klaten, Jawa Tengah",23000.0,-0.1196,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kab. Kotabaru, Kalimantan Selatan",32000.0,-0.0303,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kab. Kotawaringin Timur, Kalimantan Tengah",32000.0,0.0256,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kab. Kudus, Jawa Tengah",25750.0,-0.0885,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Lombok Timur, Nusa Tenggara Barat",29000.0,-0.0492,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kab. Majene, Sulawesi Barat",25500.0,-0.0727,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Maluku Tenggara, Maluku",40000.0,0.0,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kab. Mamuju, Sulawesi Barat",23500.0,-0.1048,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Manokwari, Papua Barat",36000.0,-0.046,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kab. Merauke, Papua",40000.0,-0.1111,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Mimika, Papua",35000.0,-0.0541,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Nabire, Papua",36875.0,-0.0134,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kab. Polewali Mandar, Sulawesi Barat",36000.0,0.1077,mahal,0.042,False
+2026-12-25,2026-11,telur ayam,"Kab. Sikka, Nusa Tenggara Timur",31450.0,-0.0675,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Sintang, Kalimantan Barat",33000.0,-0.0407,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kab. Sragen, Jawa Tengah",23750.0,-0.1017,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Sukoharjo, Jawa Tengah",22500.0,-0.1262,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kab. Sumba Timur, Nusa Tenggara Timur",33050.0,-0.0716,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Sumbawa, Nusa Tenggara Barat",28750.0,-0.0254,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kab. Sumenep, Jawa Timur",24750.0,-0.1316,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kab. Tabalong, Kalimantan Selatan",28000.0,-0.0968,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Tasikmalaya, Jawa Barat",24750.0,-0.1041,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kab. Wonogiri, Jawa Tengah",23125.0,-0.1494,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kota Ambon, Maluku",30400.0,-0.0732,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Balikpapan, Kalimantan Timur",30450.0,-0.0638,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Banda Aceh, Aceh",28625.0,-0.0378,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Bandar Lampung, Lampung",25000.0,-0.0868,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Bandung, Jawa Barat",25250.0,-0.1179,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kota Banjarmasin, Kalimantan Selatan",26500.0,-0.094,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Bau-Bau, Sulawesi Tenggara",29225.0,-0.0704,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Bekasi, Jawa Barat",24750.0,-0.1316,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kota Bengkulu, Bengkulu",27400.0,-0.0632,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Bima, Nusa Tenggara Barat",30000.0,0.0,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Blitar, Jawa Timur",24000.0,-0.139,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kota Bogor, Jawa Barat",25500.0,-0.0973,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Bukittinggi, Sumatera Barat",29200.0,-0.0021,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Cilegon, Banten",25000.0,-0.0741,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Cirebon, Jawa Barat",24500.0,-0.1131,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Denpasar, Bali",26550.0,-0.0765,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Depok, Jawa Barat",25000.0,-0.115,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Dumai, Riau",28900.0,-0.0286,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Gorontalo, Gorontalo",33575.0,-0.0482,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Gunungsitoli, Sumatera Utara",36000.0,0.0,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Jakarta Selatan, DKI Jakarta",25500.0,-0.0973,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Jakarta Timur, DKI Jakarta",24800.0,-0.1229,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kota Jambi, Jambi",25375.0,-0.0287,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Jayapura, Papua",35750.0,-0.0138,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Kediri, Jawa Timur",23125.0,-0.1169,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kota Kendari, Sulawesi Tenggara",28375.0,-0.0735,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Kotamobagu, Sulawesi Utara",30625.0,-0.0239,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Kupang, Nusa Tenggara Timur",29200.0,-0.0387,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Lhokseumawe, Aceh",27950.0,-0.0668,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Lubuklinggau, Sumatera Selatan",29850.0,-0.0355,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Madiun, Jawa Timur",23000.0,-0.1481,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kota Makassar, Sulawesi Selatan",25250.0,-0.0561,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Malang, Jawa Timur",22250.0,-0.1442,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kota Manado, Sulawesi Utara",30750.0,-0.012,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Mataram, Nusa Tenggara Barat",27000.0,-0.0609,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Medan, Sumatera Utara",27840.0,-0.0333,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Metro, Lampung",25750.0,-0.0804,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Padang, Sumatera Barat",28000.0,-0.0667,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Padangsidimpuan, Sumatera Utara",28800.0,-0.0526,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Palangka Raya, Kalimantan Tengah",33200.0,-0.0349,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Palembang, Sumatera Selatan",24500.0,-0.0841,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Palopo, Sulawesi Selatan",25300.0,-0.063,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Palu, Sulawesi Tengah",30875.0,-0.0565,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Pangkalpinang, Kepulauan Bangka Belitung",33975.0,0.0,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Parepare, Sulawesi Selatan",23375.0,-0.0575,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Pekanbaru, Riau",28433.0,-0.0475,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Pematangsiantar, Sumatera Utara",29725.0,-0.0357,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Pontianak, Kalimantan Barat",32088.0,-0.0066,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Probolinggo, Jawa Timur",22500.0,-0.1346,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kota Semarang, Jawa Tengah",24500.0,-0.0968,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Serang, Banten",25000.0,-0.1071,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Sibolga, Sumatera Utara",29900.0,-0.0229,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Singkawang, Kalimantan Barat",27500.0,-0.0351,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Sorong, Papua Barat",33825.0,-0.0532,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Sukabumi, Jawa Barat",25000.0,-0.1071,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Surabaya, Jawa Timur",24250.0,-0.0935,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Surakarta, Jawa Tengah",24375.0,-0.0845,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Tangerang, Banten",25250.0,-0.1293,murah,0.321,True
+2026-12-25,2026-11,telur ayam,"Kota Tarakan, Kalimantan Utara",30625.0,-0.0649,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Tasikmalaya, Jawa Barat",24500.0,-0.1131,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Tegal, Jawa Tengah",24950.0,-0.1113,murah,0.321,False
+2026-12-25,2026-11,telur ayam,"Kota Ternate, Maluku Utara",41225.0,0.0,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Tual, Maluku",40000.0,0.0,wajar,0.102,False
+2026-12-25,2026-11,telur ayam,"Kota Yogyakarta, DI Yogyakarta",24500.0,-0.0841,murah,0.321,False
+2026-12-25,2026-11,daging ayam,"Kab. Aceh Barat, Aceh",34150.0,-0.0187,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Banggai, Sulawesi Tengah",32500.0,0.04,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Banyumas, Jawa Tengah",36750.0,-0.0516,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kab. Banyuwangi, Jawa Timur",32500.0,-0.058,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kab. Belitung, Kepulauan Bangka Belitung",44250.0,0.0663,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Bone, Sulawesi Selatan",34000.0,0.0074,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Boyolali, Jawa Tengah",36000.0,-0.0137,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Buleleng, Bali",41000.0,-0.0465,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Bulukumba, Sulawesi Selatan",34000.0,0.1624,mahal,0.027,False
+2026-12-25,2026-11,daging ayam,"Kab. Bulungan, Kalimantan Utara",46750.0,-0.0833,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kab. Bungo, Jambi",37375.0,-0.118,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kab. Cilacap, Jawa Tengah",35250.0,-0.0962,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kab. Cirebon, Jawa Barat",33750.0,-0.0722,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kab. Gorontalo, Gorontalo",33300.0,0.0246,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Indragiri Hilir, Riau",28000.0,-0.2,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kab. Jayapura, Papua",44000.0,-0.0486,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Jayawijaya, Papua",62500.0,0.0549,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Jember, Jawa Timur",30833.0,-0.1106,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kab. Kampar, Riau",26000.0,-0.1875,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kab. Karanganyar, Jawa Tengah",36750.0,-0.0134,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Klaten, Jawa Tengah",35500.0,-0.0035,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Kotabaru, Kalimantan Selatan",47000.0,0.0217,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Kotawaringin Timur, Kalimantan Tengah",35750.0,-0.0138,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Kudus, Jawa Tengah",39000.0,0.0263,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Lombok Timur, Nusa Tenggara Barat",35000.0,-0.0789,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kab. Majene, Sulawesi Barat",30000.0,0.0714,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Maluku Tenggara, Maluku",50000.0,0.0,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Mamuju, Sulawesi Barat",32325.0,0.0986,mahal,0.027,False
+2026-12-25,2026-11,daging ayam,"Kab. Manokwari, Papua Barat",50300.0,-0.0152,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Merauke, Papua",55000.0,0.0,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Mimika, Papua",45000.0,-0.0055,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Nabire, Papua",50000.0,0.0526,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Polewali Mandar, Sulawesi Barat",35000.0,0.1667,mahal,0.027,False
+2026-12-25,2026-11,daging ayam,"Kab. Sikka, Nusa Tenggara Timur",48350.0,-0.0252,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Sintang, Kalimantan Barat",44500.0,-0.0056,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Sragen, Jawa Tengah",37000.0,0.0102,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Sukoharjo, Jawa Tengah",38500.0,0.0336,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Sumba Timur, Nusa Tenggara Timur",55000.0,0.0,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Sumbawa, Nusa Tenggara Barat",41500.0,0.0375,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Sumenep, Jawa Timur",41500.0,0.0,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Tabalong, Kalimantan Selatan",42500.0,0.0494,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Tasikmalaya, Jawa Barat",37000.0,-0.039,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kab. Wonogiri, Jawa Tengah",36750.0,-0.0068,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Ambon, Maluku",46525.0,0.0153,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Balikpapan, Kalimantan Timur",39075.0,-0.0201,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Banda Aceh, Aceh",38000.0,-0.0617,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kota Bandar Lampung, Lampung",35000.0,0.037,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Bandung, Jawa Barat",41500.0,0.0122,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Banjarmasin, Kalimantan Selatan",43250.0,0.0422,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Bau-Bau, Sulawesi Tenggara",36525.0,0.0249,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Bekasi, Jawa Barat",36000.0,-0.071,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kota Bengkulu, Bengkulu",34500.0,-0.1662,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Bima, Nusa Tenggara Barat",40000.0,-0.1111,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Blitar, Jawa Timur",33500.0,-0.0946,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kota Bogor, Jawa Barat",38750.0,-0.0252,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Bukittinggi, Sumatera Barat",53375.0,-0.0656,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kota Cilegon, Banten",38000.0,-0.0732,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kota Cirebon, Jawa Barat",33750.0,-0.0816,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kota Denpasar, Bali",39000.0,-0.028,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Depok, Jawa Barat",37250.0,-0.097,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Dumai, Riau",29500.0,-0.1449,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Gorontalo, Gorontalo",38000.0,0.0857,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Gunungsitoli, Sumatera Utara",49500.0,-0.0791,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kota Jakarta Selatan, DKI Jakarta",39000.0,-0.0488,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Jakarta Timur, DKI Jakarta",38775.0,-0.0318,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Jambi, Jambi",30750.0,-0.1961,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Jayapura, Papua",49000.0,0.0155,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Kediri, Jawa Timur",32250.0,-0.0753,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kota Kendari, Sulawesi Tenggara",35525.0,-0.0066,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Kotamobagu, Sulawesi Utara",40675.0,0.0093,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Kupang, Nusa Tenggara Timur",45075.0,-0.0535,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kota Lhokseumawe, Aceh",30500.0,-0.2278,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Lubuklinggau, Sumatera Selatan",36000.0,-0.1,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Madiun, Jawa Timur",35000.0,-0.0141,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Makassar, Sulawesi Selatan",28500.0,0.0,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Malang, Jawa Timur",35500.0,-0.0139,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Manado, Sulawesi Utara",42000.0,0.0182,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Mataram, Nusa Tenggara Barat",34500.0,-0.1039,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Medan, Sumatera Utara",31000.0,-0.2346,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Metro, Lampung",33500.0,-0.0759,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kota Padang, Sumatera Barat",43750.0,-0.106,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Padangsidimpuan, Sumatera Utara",44500.0,0.023,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Palangka Raya, Kalimantan Tengah",40000.0,-0.0123,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Palembang, Sumatera Selatan",32000.0,-0.1111,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Palopo, Sulawesi Selatan",30250.0,0.0614,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Palu, Sulawesi Tengah",36800.0,0.0,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Pangkalpinang, Kepulauan Bangka Belitung",38750.0,-0.1193,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Parepare, Sulawesi Selatan",25925.0,-0.0486,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Pekanbaru, Riau",26333.0,-0.1898,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Pematangsiantar, Sumatera Utara",27750.0,-0.2804,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Pontianak, Kalimantan Barat",31625.0,0.008,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Probolinggo, Jawa Timur",35000.0,-0.0789,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kota Semarang, Jawa Tengah",35000.0,-0.0541,murah,0.45,False
+2026-12-25,2026-11,daging ayam,"Kota Serang, Banten",38000.0,-0.013,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Sibolga, Sumatera Utara",47000.0,-0.0259,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Singkawang, Kalimantan Barat",34750.0,-0.028,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Sorong, Papua Barat",46825.0,-0.0338,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Sukabumi, Jawa Barat",39000.0,-0.0189,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Surabaya, Jawa Timur",36000.0,-0.0368,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Surakarta, Jawa Tengah",35750.0,-0.0338,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Tangerang, Banten",37250.0,-0.1437,murah,0.45,True
+2026-12-25,2026-11,daging ayam,"Kota Tarakan, Kalimantan Utara",40500.0,-0.0299,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Tasikmalaya, Jawa Barat",38250.0,-0.0192,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Tegal, Jawa Tengah",39500.0,0.0064,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Ternate, Maluku Utara",45000.0,0.0112,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Tual, Maluku",50000.0,0.0,wajar,0.15,False
+2026-12-25,2026-11,daging ayam,"Kota Yogyakarta, DI Yogyakarta",35000.0,-0.0604,murah,0.45,False
